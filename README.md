@@ -1,5 +1,5 @@
 # About
-Technical AI Research Analyst with 1 year of experience in Prompt Engineering, AI Evaluation, Agentic AI systems, 
+Technical AI Research Analyst with 1.5+ years of experience in Prompt Engineering, AI Evaluation, Agentic AI systems, 
 and Large Language Models (LLMs). Experienced in designing and optimizing prompts, evaluating model behavior, 
 improving reasoning quality, reducing hallucinations, and benchmarking LLM performance. Hands-on experience 
 building Generative AI applications using Python, LangChain, FastAPI, Google ADK, Retrieval-Augmented Generation 
@@ -8,7 +8,7 @@ building Generative AI applications using Python, LangChain, FastAPI, Google ADK
 Hello There!👋🏻 
 **Nandish** here!
 
-I hold a **Bachelor of Computer Applications** degree from **Bengaluru City University** with 1 year of experience as an **Technical AI Research Analyst**, specializing in _Prompt Engineering_, _AI Evaluation_, _Generative AI_ and _LLMs_. I enjoy building AI applications that are reliable, context-aware, and aligned with real-world user needs.
+I hold a **Bachelor of Computer Applications** degree from **Bengaluru City University** with 1.5+ years of experience as an **Technical AI Research Analyst**, specializing in _Prompt Engineering_, _AI Evaluation_, _Generative AI_ and _LLMs_. I enjoy building AI applications that are reliable, context-aware, and aligned with real-world user needs.
 
 My interests span **AI Engineering, Agentic AI, Retrieval-Augmented Generation (RAG), and Multi-Agent Systems**. I enjoy experimenting with _prompts_, _reasoning techniques,_ _AI workflows,_ and _orchestration strategies_ to improve _model accuracy,_ _reduce hallucinations,_ and deliver _high-quality_ AI experiences.
 
